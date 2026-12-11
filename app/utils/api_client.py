@@ -1,8 +1,8 @@
 
 import requests
 
-
-API_URL = "http://127.0.0.1:8000"
+# Deployed FastAPI backend on Render
+API_URL = "https://hr-job-change-api.onrender.com"
 
 
 def check_api_health():
@@ -13,7 +13,7 @@ def check_api_health():
     try:
         response = requests.get(
             f"{API_URL}/health",
-            timeout=5
+            timeout=30
         )
 
         response.raise_for_status()
@@ -29,15 +29,14 @@ def check_api_health():
 
 def predict_job_change(candidate_data):
     """
-    Send candidate information to the existing
-    FastAPI prediction endpoint.
+    Send candidate information to the FastAPI prediction endpoint.
     """
 
     try:
         response = requests.post(
             f"{API_URL}/predict",
             json=candidate_data,
-            timeout=15
+            timeout=60
         )
 
         response.raise_for_status()
