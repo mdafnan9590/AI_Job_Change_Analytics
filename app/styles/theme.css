@@ -1,0 +1,108 @@
+/* Main dashboard background */
+.stApp {
+    background-color: #0B1220;
+    color: #F1F5F9;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #111C2E;
+    border-right: 1px solid #26354D;
+}
+
+/* Sidebar headings */
+section[data-testid="stSidebar"] h2 {
+    color: #FFFFFF;
+}
+
+/* Main headings */
+h1,
+h2,
+h3 {
+    color: #F8FAFC !important;
+    font-weight: 700;
+}
+
+/* Paragraphs */
+p,
+label {
+    color: #CBD5E1;
+}
+
+/* KPI cards */
+div[data-testid="stMetric"] {
+    background-color: #17243A;
+    border: 1px solid #34445F;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+/* Metric labels */
+div[data-testid="stMetricLabel"] {
+    color: #AAB8CC;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"] {
+    color: #FFFFFF;
+}
+
+/* Buttons */
+.stButton>button,
+.stFormSubmitButton>button {
+    background-color: #E5484D;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+}
+
+/* Button hover */
+.stButton>button:hover,
+.stFormSubmitButton>button:hover {
+    background-color: #C9363D;
+    color: #FFFFFF;
+    border: none;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input {
+    background-color: #17243A;
+    color: #FFFFFF;
+    border: 1px solid #34445F;
+    border-radius: 7px;
+}
+
+/* Select boxes */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #17243A;
+}
+
+/* Charts and containers */
+div[data-testid="stPlotlyChart"] {
+    background-color: #111C2E;
+    border: 1px solid #26354D;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Horizontal separator */
+hr {
+    border-color: #34445F;
+}
+
+/* Footer text */
+.dashboard-footer {
+    color: #8492A6;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+}
